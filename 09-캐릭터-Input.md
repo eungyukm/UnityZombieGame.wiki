@@ -15,7 +15,7 @@ public class CharacterInput : MonoBehaviour
     public string moveAxisName = "Vertical";
     public string rotateAxisName = "Horizontal";
 
-    public float Move
+    public float move
     {
         get;
         private set;
@@ -30,7 +30,7 @@ public class CharacterInput : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Move = Input.GetAxis(moveAxisName);
+        move = Input.GetAxis(moveAxisName);
         rotate = Input.GetAxis(rotateAxisName);        
     }
 }
